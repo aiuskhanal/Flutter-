@@ -1,0 +1,5 @@
+
+#1----------- What is dart? ---------
+-> Dart is an open-source, object oriented, class-based and garbage -collected programming language developed by Google.It is designged for developing fast applications on any platforms, including web, mobile (through Flutter), desktop and server-side.
+
+#2 --------
